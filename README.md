@@ -3,19 +3,3 @@
 ![Alt Text](https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdm5lbWtvZHk2NXBybTN4Zm5xNHc1dHlrYmNzZTZrZzNmaGlramEzciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MeLIQ7uiE6fGPczNVF/giphy.gif)
 
 OPEN TO CONTRIBUTE TO EXISTING CODE. SIMPLY MENTION MY USERNAME.
-
-Currently i am upto/interested: **(i know you don't care, i wrote this because i sometimes forget too what i used to like)**
-
-    LLMs workflow on personal local hardware, liberated!
-    Rust!!! i think one man can change the world with it. Performant and fail-proof (hard to really master)
-    'Writing' all information i can about everything i possibly can in DB system (see logseq), so that i can feed it into my own LLM.
-    Agentic workflows that uses multiple models and can autonomously talk to each other. (TMUX it and improve my life)
-    Snow leopards.
-    Quant finance. 
-    Building 'Books' collection (Anna's Archive style) information retrieval system where i can ask quick questions from within a 1000 page book.
-    Collecting more books. Hoarding PDFs like a digital dragon, building a RAG system just to talk to them.
-    Linux distro hopping.
-    Embedded engineering and autonomous robotics (drones, submarines) (distant)
-
-
-Vibe coding is obsolete, real ones aura code.
